@@ -1,0 +1,157 @@
+.navbar{
+    height: 18vh;
+    background: radial-gradient(
+        circle at top right,
+        #D4AF37,
+        black 35%
+    );
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 2px solid gold;
+    box-shadow: 0px 3px 9px gold;
+}
+
+.Nav-logo{
+    height: 90%;
+    margin-left: 3%;
+}
+
+.Nav-links{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 15%;
+    width: 30%;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+    font-weight: bolder;
+    color:Gold;
+     
+}
+
+.Nav-link{
+    text-decoration: none;
+    color: Gold;
+}
+
+.Nav-link-B{
+    text-decoration: none;
+    color:black 
+}
+
+.Nav-link:hover,.Nav-link-B:hover{
+    transform: scale(1.3);
+}
+
+.Nav-link:active,
+.Nav-link-B:active {
+    transform: scale(0.92);
+    transition: transform 0.1s ease;
+}
+
+.Menu-btn{
+    display: none;
+}
+
+.Nav-menu{
+    display: none;
+}
+
+@media screen and (max-width: 699px) {
+    .navbar{
+        height: 70px;
+        justify-content: space-between;
+        overflow: hidden;
+    }
+    .Nav-links{
+        display: none;
+    }
+    .Nav-logo{
+        height: 80%;
+        margin-left: 5%;
+    }
+
+    .Menu-btn{
+    display: block;
+    width: 17%;
+    height: 90%;
+    margin-right: 5%;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+   }
+    .Nav-menu{
+        display: block;
+        height: 80%;
+
+    }
+
+    .Nav-link{
+    text-decoration: none;
+    color: Gold;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+    font-weight: bold;
+    }
+
+
+    .Nav-dropdown{
+       position: absolute;
+       height:100%;
+       width: 100%;
+       background-color: rgba(0, 0, 0, 0.804);
+       animation: menu-slide 1.2s ease-out forwards;
+    }
+
+    .Nav-dropdown-content{
+     
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: start;
+        margin: 10%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.804);
+        height: fit-content;
+        width: fit-content;
+        z-index: 4;
+
+    }
+
+    .Nav-close-btn{
+        margin:3% 2% 0 90% ;
+        border: none;
+        color: gold;
+        font-size: 25px;
+        font-weight: bold;
+        background-color: transparent;
+    }
+    @keyframes menu-slide {
+ from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+    
+}
+}
+
+@media (min-width: 700px) and (max-width: 1024px){
+    
+    .navbar{
+        height: 200px;
+    }
+
+    .Nav-links{
+        width: 40%;
+        font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+    }
+    .Nav-logo{
+        height: 80%;
+        margin-left: 5%;
+    }
+}

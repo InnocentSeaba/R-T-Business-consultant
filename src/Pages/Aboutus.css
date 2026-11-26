@@ -1,0 +1,170 @@
+.AboutUs-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: start;
+    padding: 5% 0;
+}
+
+.Aboutus-P1{
+    width: 80%;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2{
+    width: 80%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2 h3{
+    font-weight: bolder;
+    font-size: clamp(1.3rem, 1.5vw, 1.9rem);
+    color: gold;
+}
+
+.CEO-image{
+    width: 40%;
+    height:auto;
+    object-fit: cover;
+    margin: 2% 2% 2% 0;
+}
+
+.CEO-P{
+    width: 80%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.CEO{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 699px) {
+    .AboutUs-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: start;
+    padding: 5% 0;
+}
+
+.Aboutus-P1{
+    width: 80%;
+     margin: 10% 0 5% 0;
+     font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2{
+    width: 80%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2 h3{
+    font-weight: bolder;
+    font-size: clamp(1rem, 1.2vw, 1.6rem);
+    color: gold;
+}
+
+
+
+.Aboutus-P2i{
+    width: 100%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.CEO-image{
+    width: 100%;
+    height:auto;
+    object-fit: cover;
+    margin: 2% 2% 2% 0;
+}
+
+.CEO-P{
+    width: 100%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.CEO{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+}
+
+}
+
+@media (min-width: 700px) and (max-width: 1024px){
+        .AboutUs-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: start;
+    padding: 5% 0;
+}
+
+.Aboutus-P1{
+    width: 80%;
+     margin: 10% 0 5% 0;
+     font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2{
+    width: 80%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.Aboutus-P2 h3{
+    font-weight: bolder;
+    font-size: clamp(1rem, 1.2vw, 1.6rem);
+    color: gold;
+}
+
+.Aboutus-P2i{
+    width: 100%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.CEO-image{
+    width: 100%;
+    height:auto;
+    object-fit: cover;
+    margin: 2% 2% 2% 0;
+}
+
+.CEO-P{
+    width: 100%;
+    margin: 5% 0;
+    font-size: clamp(1rem, 0.9rem + 0.3vw, 1.3rem);
+}
+
+.CEO{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+}
+}

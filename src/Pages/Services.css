@@ -1,0 +1,90 @@
+.Services-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: gold;
+    text-align: center;
+}
+
+.list-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: start;
+
+}
+
+.Btns-container{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5% 0; 
+}
+
+@media screen and (max-width: 699px) {
+
+    .Services-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: gold;
+    text-align: center;
+}
+
+.list-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: start;
+    flex-wrap: wrap;
+
+}
+
+.Btns-container{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5% 0; 
+}
+
+}
+
+@media (min-width: 700px) and (max-width: 1024px){
+       .Services-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: gold;
+    text-align: center;
+}
+
+.list-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: start;
+
+}
+
+.Btns-container{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 5% 0; 
+}
+}
